@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="1" name="Test">
+    <classes>
+        <parameter name="browser" value="edge"></parameter>
+
+      <class name="testngScripts.CrossBowser1"/>
+      <class name="testngScripts.CrossBrowser3"/>
+      <class name="testngScripts.CrossBrowser4"/>
+      <class name="testngScripts.Crossbrowser2"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

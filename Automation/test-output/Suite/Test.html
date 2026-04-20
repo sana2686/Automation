@@ -1,0 +1,428 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>29/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Apr 02 14:40:55 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (428 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testngScripts.Delete_customer.delete()'><b>delete</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-854487022" onClick='toggleBox("Output-854487022", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-854487022" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-854487022">
+customer deleted<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.create()'><b>create</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1714113641" onClick='toggleBox("Output-1714113641", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1714113641" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1714113641">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.create()'><b>create</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1740846921" onClick='toggleBox("Output-1740846921", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1740846921" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1740846921">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.create()'><b>create</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-2014461570" onClick='toggleBox("Output-2014461570", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2014461570" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2014461570">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.create()'><b>create</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-621300254" onClick='toggleBox("Output-621300254", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-621300254" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-621300254">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.update()'><b>update</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1296456465" onClick='toggleBox("Output-1296456465", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1296456465" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1296456465">
+customer updated<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.modify()'><b>modify</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1409154977" onClick='toggleBox("Output-1409154977", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1409154977" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1409154977">
+customer modified<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.delete()'><b>delete</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1473771722" onClick='toggleBox("Output-1473771722", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1473771722" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1473771722">
+customer deleted<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.create()'><b>create</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-359368949" onClick='toggleBox("Output-359368949", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-359368949" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-359368949">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.add()'><b>add</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1833848849" onClick='toggleBox("Output-1833848849", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1833848849" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1833848849">
+customer added<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.create()'><b>create</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1944201789" onClick='toggleBox("Output-1944201789", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1944201789" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1944201789">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.update()'><b>update</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1249875355" onClick='toggleBox("Output-1249875355", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1249875355" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1249875355">
+customer updated<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.CreateCustomer.delete()'><b>delete</b><br>Test class: testngScripts.CreateCustomer<br/>
+<a href="#Output-1910438136" onClick='toggleBox("Output-1910438136", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1910438136" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1910438136">
+bye<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.CreateCustomer@6ed3ccb2</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.create()'><b>create</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1207608476" onClick='toggleBox("Output-1207608476", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1207608476" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1207608476">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.create()'><b>create</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-263885523" onClick='toggleBox("Output-263885523", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-263885523" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-263885523">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.update()'><b>update</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-710190911" onClick='toggleBox("Output-710190911", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-710190911" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-710190911">
+customer updated<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.create()'><b>create</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-198499365" onClick='toggleBox("Output-198499365", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-198499365" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-198499365">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.CreateCustomer.create()'><b>create</b><br>Test class: testngScripts.CreateCustomer<br/>
+<a href="#Output-375457936" onClick='toggleBox("Output-375457936", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-375457936" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-375457936">
+hi<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.CreateCustomer@6ed3ccb2</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.modify()'><b>modify</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1478150312" onClick='toggleBox("Output-1478150312", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1478150312" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1478150312">
+customer modified<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.create()'><b>create</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-1606286799" onClick='toggleBox("Output-1606286799", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1606286799" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1606286799">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.create()'><b>create</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-1325144078" onClick='toggleBox("Output-1325144078", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1325144078" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1325144078">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.create()'><b>create</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1899223686" onClick='toggleBox("Output-1899223686", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1899223686" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1899223686">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.modify()'><b>modify</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-379645464" onClick='toggleBox("Output-379645464", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-379645464" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-379645464">
+customer modified<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.create()'><b>create</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-842179210" onClick='toggleBox("Output-842179210", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-842179210" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-842179210">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Modify_customer.create()'><b>create</b><br>Test class: testngScripts.Modify_customer<br/>
+<a href="#Output-1992550266" onClick='toggleBox("Output-1992550266", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1992550266" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1992550266">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Modify_customer@9d5509a</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.add()'><b>add</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-1030684756" onClick='toggleBox("Output-1030684756", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1030684756" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1030684756">
+customer added<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Update_customer.delete()'><b>delete</b><br>Test class: testngScripts.Update_customer<br/>
+<a href="#Output-1348453796" onClick='toggleBox("Output-1348453796", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1348453796" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1348453796">
+customer deleted<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Update_customer@74e52ef6</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.add()'><b>add</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1432536094" onClick='toggleBox("Output-1432536094", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1432536094" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1432536094">
+customer added<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+<tr>
+<td title='testngScripts.Delete_customer.create()'><b>create</b><br>Test class: testngScripts.Delete_customer<br/>
+<a href="#Output-1292838001" onClick='toggleBox("Output-1292838001", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1292838001" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1292838001">
+customer created<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testngScripts.Delete_customer@1a677343</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" parallel="Tests">
+  <test thread-count="3" name="Test1">
+    <classes>
+      <class name="testngScripts.All_testscript_using_parallel"/>
+      <class name="testngScripts.parallel"/>
+      </classes>
+  </test> <!-- Test -->
+<test thread-count="3" name="Test2">
+    <classes>
+  
+      <class name="testngScripts.Parellel_execution"/>
+    </classes>
+  </test> <!-- Test -->
+   <test thread-count="3" name="Test3">
+    <classes>
+  
+        <class name="testngScripts.parallel2"/>
+          </classes>
+  </test> <!-- Test -->
+
+
+</suite> <!-- Suite -->

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" paralel="Tests">
+
+  <test thread-count="2" name="Test1">
+  <parameter name="browser" value="edge"></parameter>
+    <classes>
+      <class name="testngScripts.CrossBowser1"/>
+      <class name="testngScripts.CrossBrowser3"/>
+      </classes>
+  </test> <!-- Test -->
+    <test thread-count="2" name="Test2">
+
+   <parameter name="browser" value="chrome"></parameter>
+    <classes>
+ 
+  <class name="testngScripts.CrossBrowser4"/>
+      <class name="testngScripts.Crossbrowser2"/>
+     </classes>
+  </test> 
+    
+  
+</suite> <!-- Suite -->

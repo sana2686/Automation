@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testngScripts.Modify_customer"/>
+      <class name="testngScripts.Update_customer"/>
+      <class name="testngScripts.CreateCustomer"/>
+      <class name="testngScripts.Delete_customer"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
